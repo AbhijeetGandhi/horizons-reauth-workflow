@@ -1,0 +1,535 @@
+Automations Catch Up - May 08
+VIEW RECORDING - 50 mins (No highlights): https://fathom.video/share/jduzLkPzPpwxcShLtEdxUrjL-AQ_xBzK
+
+---
+
+0:00 - Kara David (Horizons ABA)
+  Are you, you're gonna hack us this important meeting? no, not at Just kidding.
+
+0:07 - Jay Pokharna
+  Abhijeet is the same.
+
+0:08 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  He's been in too many meetings, Fathom saying he's not human. Right. It's not human. For sure. Okay.
+
+0:18 - Kara David (Horizons ABA)
+  So we made this meeting just because we've had some questions, but then looking at our questions list, there's not a lot.  And then Mika and I have one of the same questions. So I think we just worded it differently about names and I didn't realize it until I already entered it, but there's not a ton in here.  I guess we can go. And I think individual people, as we start talking, we might come up with more things as, as well.
+
+0:40 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  Just some questions. And then Chris is out.
+
+0:42 - Kara David (Horizons ABA)
+  So if he has any additional questions, we can always follow up, but he went home sick today. So, um, in this, in this, I think the biggest ones that we're seeing is like Monday to make where we moved everything over to make, but then there's a lot of automation still following in Monday.  Which is causing confusion. So Chris didn't enter it, but I know a big one was for the submissions for treatment plans.  They were getting a link that was not the appropriate link through Monday, but then also getting the actual link through make.
+
+1:14 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  Um, so then we had BCBAs that were submitting it, but it was using the wrong link. Okay, I see.  Yeah. maybe that explains the issue of a lot of the BCBAs, uh, like, you know, using the wrong document and then realizing like the automations are not in there because the actual document was different.  So it's good. So Jay, let's note that, uh, make sure that we, we are actually on doing the audit of like documenting everything we have in make versus Monday.  So again, it's going to be a long process, almost a week or two, since we have more than like, I don't know, 300 automations now.  So, um, but yeah, yeah, I think these are the ones that we know we'll look into first about the treatment plan.  And Jay, think it would be a good idea if we could just, uh, open up the sheet and we just start typing out the notes.  Um, right now. So, you know, it's, it's all, it's just Jay has better understanding of these automations than me now.  Yeah. Isn't that nice? Isn't that so nice for you, Abhi?
+
+2:12 - Kara David (Horizons ABA)
+  You, you've like, you're not having to hold it all in your head anymore. Absolutely. I mean, it's, it's pleasure to have him.
+
+2:20 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  Yeah. It's so good. Um, yep. So guys, is my screen visible?
+
+2:27 - Jay Pokharna
+  Yep. Yeah. Let's go one by one. Yeah.
+
+2:36 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  So now let's maybe make a column on the right of notes or something, and then just add them, you know, the details, you know, we could just put them in that answer one too, if you want, yeah, sure.  So the first one, so I think the treatment plan is the one Kara mentioned this, so let's just write that, which is a duplicate one, and then we don't need to like, you know, find out the automation right now, Jay, we could just, you know, write in the answer sections so that, you know, it's there and then probably after call, because I know there's a lot, it will take too much time to find out.  So what if we, what should I like? Just, just, you know, the treatment plan automations, like BCB is getting two different links, and then we divide it out later, yeah.
+
+3:52 - Jay Pokharna
+  Yes, well, probably in Monday, I guess, this automation. Yeah, so you can just put it in the first row, where it's.
+
+4:08 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  So any other automations that you know of, which are like, you know, duplicated ones in Monday Make?
+
+4:14 - Kara David (Horizons ABA)
+  Yeah, the top one that I have listed, I think you might have turned off some of them, but the RBT and BCBA onboarding form, we have it in both, I believe.  And then same thing with like the 40 hour course. I think we turned that one off, but 40 hour course submissions, I was getting like three emails for each submission.  Cause I was getting like two Monday ones and then a Make one. Okay. Okay.
+
+4:35 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  I got it.
+
+4:36 - Jay Pokharna
+  Kara, you mean that staffing one where it mentioned that the tech is ready for staffing?
+
+4:42 - Kara David (Horizons ABA)
+  Yeah, but the, I want the ones that you guys created, the Make ones, I was also getting like a plain email, just saying like ready for staffing or they completed their 40 hour course.  I think you turned them off, but I just listed them just in case. Yeah. Yeah.
+
+4:55 - Jay Pokharna
+  Just like to quickly again, that there were two, actually two of those. Promissions in Monday itself, we disabled one earlier, but the other one left unnoticed, that's why you are getting duplicate emails again.  But I recently disabled all the ones that were in Monday, so now we have only in May. Okay, awesome.
+
+5:17 - Kara David (Horizons ABA)
+  Thank you.
+
+5:23 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  Anything else on the same side of duplicate emails? I don't think so.
+
+5:34 - Kara David (Horizons ABA)
+  Okay, cool.
+
+5:37 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  Yeah. So we'll just, you know, look at these two. Again, I think the ATCC ones are solved, but we'll still give it another look.  And obviously the treatment plan ones, I think those are really important because if they are using the wrong link, then it just, you know, the whole automation that follows it, it's kind of goes sideways.  So yeah. Yeah. Okay. Awesome. definitely to That's That's think that's so The second one is delete and resend the onboarding packet for Dominguez siblings.  I put a ticket in for that a few days ago.
+
+6:12 - Miakara Belanger (Horizons ABA)
+  It's three different siblings, they all have the same last name. Mom said that when she goes to fill out the packet, she goes to submit it, it just won't send, won't complete.  And so I was going to just delete them and resend them, but something changed in Pandadoc, I don't know, like a few weeks ago, at least with the onboarding packets, I used to be able to, like, it used to look different and I used to be able to, like, access more and be able to, like, delete things.  And I don't have those abilities anymore, at least for the onboarding packet. So, and that one's kind of a timely thing because they've been waiting a bit for that to get fixed.  I don't know if there's a way in general to set it back to how it used to be through Pandadoc.  I don't know if it's just that one. I don't know if it's just the onboarding packets or if it's like everything's changed.
+
+7:06 - Jay Pokharna
+  Miakara actually recently Panadoc had an UI update where they changed the UI a lot. So all the features are there but they just changed the positions and made them more nested inside like drop downs and everything.  So that's why you might not be able to like maybe delete it because recently I also faced this issue where a lot of options are missing that were earlier.
+
+7:25 - Miakara Belanger (Horizons ABA)
+  Yeah I looked everywhere I couldn't find I couldn't find a way to delete it um so I wasn't sure if it was connected to something that changed with like our automation with it.
+
+7:38 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  Jay I just you know remember we had a meeting with Alex I don't know it was again quite long ago and we discussed some changes to onboarding packet just throwing it out I don't know if that is related to this issue but I don't know if you made any changes to onboarding packet after that discussion.
+
+8:07 - Miakara Belanger (Horizons ABA)
+  Okay, so the main goal is we are trying to delete this one, right? Yeah, all three of the onboarding packets for the Dominguez siblings, and then I can click the button to resend.
+
+8:20 - Jay Pokharna
+  I assume it'll work.
+
+8:22 - Miakara Belanger (Horizons ABA)
+  For some reason, they're not working.
+
+8:27 - Jay Pokharna
+  Okay, then what I will do is just delete all of this from Panadoc and just once test the automation from my side for all these three, if it is working.  Or like, if there is any issue, I will just fix that and let you know. You can like just give it try from your side of that.  Okay, thank you.
+
+8:46 - Miakara Belanger (Horizons ABA)
+  The next one is, we have an automation for the no answer group. I think it's after or on the ninth day of them being in no.  answer, they go to Bad Leads. For now, we just want to disable it. Eventually, once we have the other workflows and everything going, then it'll be a little bit more specific.  But for right now, we just don't want them disappearing after nine days, especially because the Bad Leads board is not well connected, so a bunch of data gets lost.  So if you could just turn the automation off for now, and then I'll manually move them in the meantime.  Right.
+
+9:34 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  So just to confirm, this automation was moving the records to Inactive Leads board and then setting the lead scoring to Bad Leads, right?  Like that. Yeah. Those were the two steps. Right. So Jay, think we found that one, right? is the second one.
+
+9:49 - Jay Pokharna
+  Yep. So let's just disable it for now.
+
+9:51 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  And yeah. Yeah. Awesome.
+
+9:56 - Jay Pokharna
+  Perfect. Thank you.
+
+10:00 - Miakara Belanger (Horizons ABA)
+  Yeah, number five is the same thing that we talked about. Right. There seems to be a lot of issues with all of the emails that go out.  So I guess it's connected to however the treatment plan is being named. We've got like three different kiddos recently where this like Cory Johnson, it's the email is going out saying Young's treatment plan is ready.  And that's the last name of the parent. Janae L is the name of the BCBA. Well, Janae is the name of the BCBA.  don't know whose initial the L is, but that's not really. It's the HIPAA name. It's how it's pulling the HIPAA name, Abhi, for those.
+
+10:46 - Kara David (Horizons ABA)
+  So it's not the treatment plan. It's how they're pulling the HIPAA name. And I don't know why it's doing that because it's doing it across the board for those selected ones.  And I'm seeing it on the staff matching as well. So it's not just so that. That's why I know it's the HIPAA name pulling it.  Right.
+
+11:03 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  And I think me and Jay just before the call looked into one of the records, I think it was William F.  Right. Well, what we noticed, like the HIPAA name is created as soon as a new lead is created and there is like, you the name is populated for that record.  The initial name was different. So that's why the HIPAA name was different. And maybe afterwards, when the name was changed, the HIPAA name didn't get updated.  I think that's one of the causes we noticed, right, Jay?
+
+11:29 - Kara David (Horizons ABA)
+  Can we, can we change it then where, I mean, Mika, where does HIPAA name come into effect for you?  Is it on the onboarding for packets or anything like that? No, I have no idea. I don't, I don't.  Cause HIPAA, HIPAA name was created when we started working on like client offering and all of that stuff. So could we move it back where the HIPAA name is not created until the auth is requested because then their name is going to be a hundred percent correct?  Right. Or we could just say that if there is any change in the name.
+
+12:07 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  Whatever you think is clear, because they're not touching anything for us to go out until auth is requested.
+
+12:16 - Kara David (Horizons ABA)
+  I just wasn't sure if it was on the onboarding packet or anything like that. But I think that's all full names, right, Mika?  Yeah, I mean, they do get emails with their child's name in it before then, but usually it's fine.
+
+12:31 - Miakara Belanger (Horizons ABA)
+  We've had a couple that are incorrect on the BCBA intro emails, but I think those have been mostly fixed lately.  Yeah, it just seems to be pulling from, because these emails that were going to the TPs, one is the parent's last name, one is the BCBA's name, one is the child's last name.  They're pulling from different places. It's not consistent. Right.
+
+12:55 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  So maybe let's dive into the activity history so we can just quickly identify. What are the causes of this?  Like in case of Corey Johnson, the same thing happened.
+
+13:05 - Jay Pokharna
+  Like the name was different at the time the record was created and later the name was changed due to this issue occurred.  And in case of William, the same thing happened. Yeah, so in case of William as well, the name of the record was different earlier when the record was created and later it was changed to William.  You do which the HIPAA name was created. As you can see here, the HIPAA name was created at the time of record creation.
+
+13:35 - Jessica Allin
+  Okay. That makes sense. It's different than what its current name is.
+
+13:40 - Jay Pokharna
+  Perfect.
+
+13:42 - Miakara Belanger (Horizons ABA)
+  But I will just fix that.
+
+13:43 - Jay Pokharna
+  Just like set up a small quick flow that will like, just set up the HIPAA name again, whenever the name is changed.  Okay. you.
+
+13:51 - Jessica Allin
+  Yeah.
+
+13:58 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  So I guess six and seven. And kind of the same thing, we mainly need to fix the issue with the HIPAA name, and I think that should get both of those issues sorted.  Yeah.
+
+14:11 - Kara David (Horizons ABA)
+  Yeah, and while we're looking through that, I know Mika mentioned it, I think it's fixed, but let's just double check for the BCBA first name and the tech first name as well, just to make sure that everything's pulling correctly.  But we haven't seen issues with those ones in a little bit since Mika's flagged it. So they should be okay, but just to be safe.  sure. Yeah, sure.
+
+14:29 - Jay Pokharna
+  Sure. We'll do. Awesome.
+
+14:34 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  And then, yeah, Juliet, I think we can go on to the eighth one. Yeah, let us know. I think we recently launched one of those, right, Jay?  We haven't launched yet. We were just waiting for the confirmation, and I guess Juliet confirmed that we are good to go.
+
+14:49 - Jay Pokharna
+  guess she just asked to Alex if it's good to go. Just let me check if that or not. Yeah, Alex confirmed that the emails are okay.
+
+14:59 - Juliet Manulat (Horizons ABA)
+  Okay. Okay. E. So for that, the only request that we requested is to not email, send an email to the caregivers because the link, you cannot get the link, right?  Yeah, you mean for the caregiver, like the link that you sent?
+
+15:21 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  Actually, I would like to maybe, because the reason we couldn't figure out the link was like, I was not sure which link we are actually sending.  I looked at the call that we had, you know, initially. So if you could maybe show us like, you when you send the emails manually, I know you showed me that you are sending those links.  So if I can just understand like where in the heap those links are present, maybe we can find them, you know, an automated way to get those links as well.  Yeah. Okay. I will record a video about that.
+
+15:51 - Juliet Manulat (Horizons ABA)
+  Thank you. Yeah, that would be perfect. Awesome.
+
+15:54 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  Thank you. So, but yeah, then I think we can at least get started. Yeah, BCBA and then the technicians.  Yes, okay, perfect. So let's activate those. So I think it would, you know, on the board side, everything's looking good.  So I think that automation should be working fine.
+
+16:26 - Jay Pokharna
+  So Juliette and I need to go through this.
+
+16:29 - Kara David (Horizons ABA)
+  Basically, we changed our pay structure to semi-monthly now. So in the offer letter, it says bi-weekly and people are kind of like, we've had someone say, hey, you're supposed to pay me bi-weekly.
+
+16:40 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  So I have it on my calendar to do next week.
+
+16:42 - Kara David (Horizons ABA)
+  And then we'll update you on what needs to be changed in that offer letter template.
+
+16:50 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  Perfect. Yeah, I think it would be a quick one for us. We just need to update the template. And yeah, I think the automation just picks up the template.
+
+16:56 - Jessica Allin
+  So it should be fine.
+
+16:57 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  Yeah. Awesome. Lead tap new lead non-populating client and email columns. Okay. Is it still happening?
+
+17:12 - Miakara Belanger (Horizons ABA)
+  Some of it is fixed, but there's still, I left an example if you go into Monday intake view and the new leads, this one Christina, it's not loading right now, it's missing the email.  And the parent name is in the parent name column, but it's supposed to also pull into the client column.  It's not like a huge urgent thing. It's just, you know, saves a little bit of manual work. Absolutely.
+
+17:43 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  mean, which view? Is it in the new leads? Yeah.
+
+17:48 - Miakara Belanger (Horizons ABA)
+  Well, new leads group, if you go to clients and intake view, it's the first one. It says not provided under the client.  then parent name is Christina Marquez. right. is. She did give her email, but it just didn't pop up in there, and that's been, I think, the last few lead trap leads that have been coming in.  Okay.
+
+18:12 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  So, all right, I'm looking into the automation. think it came in on May 2nd. Okay.
+
+18:27 - Miakara Belanger (Horizons ABA)
+  Actually, it looks like we just got another lead trap, Brandon Long, same thing. Oh, well, this one, it's still missing the email, but it put the child's name, so that's good.  Actually, you know what? It's fine. The client column is fine, because it's pulling the parent name, and then it's putting not provided if they don't give the child's name, so that's fine.  They used to put the parent name in both places, but we don't need that. So it's just the email column.  Yeah.
+
+19:01 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  Okay, but yeah, I'll still give it a look on, like, you know, on the email side and then, yeah, just drop here an update on, it's just that the data coming in from LeadTrap has been in a way different formats and, like, you know, the field mappings are incorrect.  We have now added an AI model in between to just, you know, all the info and give it back to us.  So it shouldn't be breaking, but yeah, I'll, I'll check what, what's happening. Yeah. Thank you.
+
+19:28 - Miakara Belanger (Horizons ABA)
+  Um, and then I put this one in here because I don't think Kara. did, I did submit a ticket.
+
+19:35 - Kara David (Horizons ABA)
+  It can't be changed to come from me. And, um, I believe, Abhi, you guys were CC-ing me on all RBT offer letters so that I could get responded to, um, but it cannot come from me.  We tried.
+
+19:50 - Miakara Belanger (Horizons ABA)
+  Okay, because there was somebody responded to an RBT offer letter earlier, um, and I didn't see you as a CC, but maybe it's, like, well, I think if I, if I'm CC'd, though,
+
+20:00 - Kara David (Horizons ABA)
+  If they just respond, not respond all, then I get dropped off. So that's where the problem is. Because I've always received all of the offer letters.  It's just when someone responds, they're only responding to the main line, like the main. So that's where it falls off.  Okay. Yeah, and I think what they do, they see that the name is Alex and it's not intake.
+
+20:22 - Taylor Lakey (Horizons ABA)
+  So they think that they're responding to like a person. So we'll still have to loop you in then, I guess, right?  Yeah, you'll just have to keep saying like adding in Kara.
+
+20:33 - Kara David (Horizons ABA)
+  There's nothing we can do unless he adds an additional account to PandaDoc. Yeah, which I don't think he's going to do that.  Yeah. Then before we jump to the next one, we're going to hold for a second for that. Mika, I don't know if you've been seeing these emails.  Jay's followed up about an intake automations part one. He sent like a few emails over the last two weeks.  And then on Monday, looped you, like I tagged you again, saying like, hey, Mika, I'm not sure if you're seeing these.  Because he responded like, it was like the beginning of April, the end of April, and then May 3rd.
+
+21:06 - Jay Pokharna
+  I can forward it to you if you want to.
+
+21:11 - Miakara Belanger (Horizons ABA)
+  No, I just pulled it up, but it was like, it's already red, but I never saw them.
+
+21:20 - Jessica Allin
+  Yeah, so that's where, that's why I tagged because I'm like, I have a feeling that this is being filtered out somehow.
+
+21:25 - Kara David (Horizons ABA)
+  So that's why I was like, while we're on, let me just, because that's why I tagged you, but I didn't change the title of it.
+
+21:32 - Miakara Belanger (Horizons ABA)
+  Yeah, that's so strange. I wonder if this has happened in a couple emails recently where I can only pull it up when I search for it, but it's not coming up in my inbox.  Okay. Sorry about that. I will reply.
+
+21:51 - Jessica Allin
+  You're totally fine. That's why I was like, while we're all on, let me just make sure.
+
+21:54 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  And then I was like, maybe you're responding and I'm not on it. And I just wanted to throw it out there.
+
+22:04 - Miakara Belanger (Horizons ABA)
+  That's fine.
+
+22:05 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  think Jay and me has already been working on the part two automation side of things as well. So it's not like we're absolutely blocked.  So it's fine. And I think we should have an update for you on the, you know, the second part of the automations as well.  We are taking it slow for on the intake automation because it just like, you many different ones and just making sure we get it right.  yeah, but yeah, whenever you get time, um, so we'll be able to, you know, launch the part one. Yeah.  Okay. I'll get back to you by the end of the day.
+
+22:32 - Miakara Belanger (Horizons ABA)
+  I think it was mostly just like wording for, um, for like the messages that are going out.
+
+22:39 - Jessica Allin
+  Awesome. Thank you.
+
+22:41 - Kara David (Horizons ABA)
+  Um, and then Taylor's one, I think feeds into the thing that we're going to discuss is like the whole automation that we were just building Taylor.
+
+22:51 - Jessica Allin
+  So I'm guessing yours is like to remind you.
+
+22:53 - Kara David (Horizons ABA)
+  So do you, I mean, if everyone doesn't want to stay on, you don't have to, but if, if you want to, um, I, I.  was just trying to be really careful because I had to make new statuses, and I don't want to affect the current process, and unfortunately Chris isn't here, so if you guys know some of these processes, we might have to jump in, but does anyone have any other questions before I dive into reauthorizations?
+
+23:18 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  No? Okay. I just, yeah.
+
+23:23 - Kara David (Horizons ABA)
+  Well, I am going to share my screen and I'm going to turn off my camera just so it's not super slow.  Okay, so we have been working on the reauthorization process, and there is going to just be several things that have to be built, and then I have created all of these email templates as well, and Taylor, feel free to jump in at any point because I know, like, you put the note there, so I'm going to send this, I'm going to send it to the team for, like, full approval just to make sure everyone's on the same page for it, but basically, like I said, Chris is  We have a view on the client's board. It's called off expiry, or I think it is what it is.  It's the last view, and it is how we're using to track these things. But what we are starting is basically the trigger point for reauthorization is going to be 67 days before the off expires.  So with that, we're going to have to create these columns that are triggered from the off expiration date, 67 days before, 60 days before, 37 days before, 30 days before.  So basically an overview of this is that 67 days, we are going to be sending, I think, and this is where I don't have a ton of clarity, so feel free to jump in, is we will send the creation of the progress report.  And I believe that's going to go at 67 days. And I have this email that we are going to ask them to schedule their observation.  So I'm just unclear on when that initial creation happens, but basically at 67 days. We are going to reach out to them to schedule their observation with their client or reassessment with their client.  From there, we are giving them two weeks to technically get this observation done. But within seven days, we are asking to hear back from them.  So I'm just quickly going over it. I just want to talk it through if you have any questions. So 67 days we're reaching out.  We are going to need you to create, just like in the assessment process, we have a form that they can click confirm assessment date and it takes them.  I can show you that too, if you want. I can put screenshots in here as well. But it takes them to like a calendar and they can schedule their confirmation.  So then from there, we want to mimic that same process that we have for the initial authorization for the reauthorization.
+
+25:50 - Jessica Allin
+  So it's going to be pretty streamlined.
+
+25:51 - Kara David (Horizons ABA)
+  We just have to create a few extra things. I can pull up an email for it.
+
+25:58 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  Hold on one second. Yeah. Absolutely, just give me one second. I think that right now the process was like we were triggering it like 45 days right now, like the new progress report was being created for them.  Yeah, so it's changing.
+
+26:14 - Taylor Lakey (Horizons ABA)
+  Yeah, so and then with this, they'll get the template at that seven day prior to Mark, because I think right now the template is coming at 45 or I think 45 days is when they're creating the template.
+
+26:30 - Kara David (Horizons ABA)
+  Yeah, so right now they click yes to this, and then they schedule, they get this email introducing them to the family, they click this confirm scheduling date, bear with me.
+
+26:49 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  Oh, it's in super form, yeah, okay, got it.
+
+26:51 - Kara David (Horizons ABA)
+  it's in super form, and then this is linked to a column, it's linked to the client, and they choose when the assessment is completed.  So, we want. I to do the same thing, but for reauthorization. So I tried to put it in the notes up here, but now that you saw it, I could always put a screenshot in here too.  I can add that. So basically for this, we're going to put that in here so they can confirm this.  I also wasn't sure if how the link goes out. So it sounds like Taylor, correct me if wrong, they get a link separate, but maybe we also put that link into this email for the creation of the treatment plan or the progress report.
+
+27:31 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  Yeah.
+
+27:31 - Taylor Lakey (Horizons ABA)
+  I think what it is now is they like, Chris clicks the button and like, it will send them the link.  I don't think you guys, and Abhi, correct me if I'm wrong too. I don't think that they get the, the, the, the email for 45 days is just a reminder.  Like, Hey, this is when it's expiring. They don't get the template then. Correct. Oh, um, I need to check.
+
+27:57 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  Actually. Do you remember whether we. Like all the 45 days, are we sending the template or is it just the reminder on the 45 days of the mission?  I doubt we have that in Monday or not.
+
+28:10 - Jay Pokharna
+  Sorry, in week. So maybe we also add like at 67 days that is created.
+
+28:18 - Kara David (Horizons ABA)
+  I can add the note here at 67 days it's created, but also they get this email and in here it can also include the treatment plan link if you're okay with that.
+
+28:28 - Taylor Lakey (Horizons ABA)
+  Yeah, if you're asking me, I think that would be perfect.
+
+28:35 - Kara David (Horizons ABA)
+  Okay. So yeah, so when he clicks initial document created, is that what actually created? This is where I was like unsure because I haven't been part of this.  When he clicks initial document created, does that mean that the treatment plan or the progress report has then been created?  Like when he clicks the button?
+
+28:52 - Taylor Lakey (Horizons ABA)
+  Yeah. Yeah.
+
+28:54 - Kara David (Horizons ABA)
+  Or when he when he changes this status?
+
+28:56 - Taylor Lakey (Horizons ABA)
+  Yeah, like it'll say progress. I guess it does. An email goes to the BCVA and it copies intake. it says, friendly reminder, the authorization expires in 45 days on so-and-so date.  Please have this report ready for insurance three weeks prior. And then here's the link below for the progress report for this client.  So when he clicks the button, that's the email they get. But truthfully, I don't know if they get this email a separate time without Chris clicking that button.  Okay. Can you forward me that email, Taylor, if you don't mind?
+
+29:43 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  of course. Thank you.
+
+29:45 - Kara David (Horizons ABA)
+  And I'll put, this is where I don't want to disrupt the process, but there might be date changes in the process.  And I will say, Abhi and Jay, this is urgent. This is like top of the list because it's a compliance issue.
+
+29:59 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  that's you would. would. Thank
+
+30:00 - Kara David (Horizons ABA)
+  We wanna make sure that we can get this up and running. I don't think it's gonna be too many things that you need to build.  It's just a lot of like, click this button to get this email. So it should be pretty simple. It's not like a very intense automation, but it's just a lot of reminders added to the process.  And so I'm gonna send this out. I just, it's like I said, it's been a lot. So I'll add that email that Taylor just forwarded in here that we'll have to update when it goes out.  And then I'll add to update the link in here as well. So they're getting the observation and the treatment plan link all in one as well.  So from there, the goal is to submit the, like we're working backwards. The goal is to submit the treatment plan 30 days before it expires.  So with this, they can do the observation 30 days before that. So that's why we're working at that 60 day mark.  And then we're giving them a seven day notice before that to schedule it.
+
+30:54 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  So that's like where our brains are at. That's where we're going for it.
+
+30:56 - Kara David (Horizons ABA)
+  So this will be to schedule it. Um, At 60 days, if this observation has not been scheduled, so if that link has not been changed and the status hasn't been moved to observation scheduled, we would then send a follow up to the team using that same link.  And then some of these things, like you can tell where the email ends, it's just kind of for our whole team so everyone knows like what the follow up expectations are.  Like if it's Taylor jumping in, eventually Jessica jumping in, if it's Chris handling it, and then it's following again the same process as the initial assessment.  So one day after they have their assessment scheduled for, they get a follow up. I can't show you that one, but it's the same super form that says, did this assessment get completed?  Yes or no. And they go in and literally click yes or no. So we want that same thing built for this.  Like, so the link will go there. All of these things obviously in parentheses will be pulled from Monday. So the observation date, of course, like the object expiration date.  This, and the next. Again, like I said, just kind of following that initial process. If yes, just the confirmation letting them know that we received it, that it's been done, but this is their timeline.  So that if no, asking them to reschedule. So using that same link to schedule it. And then we get to the point of being ready for submissions.  So again, the goal is to submit to insurance by day 30, but by day 37, one week prior, we want it submitted to our review team.  So they have seven days to review it. So the day before it's due, we want to remind them that it's, that it's due.  If there's a personalized link for them to do it, I don't know if that, like, I don't know if that's part of the process, if they have to submit a link or if they just click a button.
+
+32:49 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  Okay.
+
+32:52 - Kara David (Horizons ABA)
+  So we don't have to upload it anymore, right? Yeah. I'll delete that. That's where I was like unsure of the process.  So I was like. So the day before, we'll remind them to do it. If it is now day 37, it's the middle of the day, we can do this as Eastern time is fine.  We want to, if it has not been moved to center for review, they'll get a follow up that it's due today, please submit it.  And then if it's now day 36 until the auth expires, Taylor and the auth team will get an email saying that they haven't submitted it.
+
+33:31 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  Yep. then Taylor will follow up these.
+
+33:34 - Kara David (Horizons ABA)
+  I will tell you for all of these emails, they, some include care and some do not. I tried to keep care out of it unless it's like approaching or do or like expired where all those initials, I don't cause that's going to go to Taylor and eventually Jessica.  I don't want them to be bombarded with it until they are like, Oh shoot, it's late. Now I have to jump in.  Yeah. So I tried to put like the two, the CCs and who to send it from just for all of these emails.  Okay, so that's that.
+
+34:03 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  And then, yeah, the email to them.
+
+34:07 - Kara David (Horizons ABA)
+  I tried to like create everything for you guys so you had it. This is like, like I said, I wasn't super clear on Chris's process.
+
+34:14 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  So what you guys currently have, I don't know. So I'm kind of skipping that in this because I don't want to misspeak for anything.
+
+34:23 - Kara David (Horizons ABA)
+  So I kind of talked a little bit about it down here and I, if there's anything I stepped on or, you know, we can change it.
+
+34:32 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  I think I might be adding more emails, but I'm not 100% sure.
+
+34:35 - Kara David (Horizons ABA)
+  These are more emails to the review team based on the, you guys are having a thread with Reese. So we just want more reminder emails to them.  So that's what these are is basically when they're moved to sent for review, we want the review team to be notified that something's going Once submitted, we give them their initial timeline of how long that they have to complete it.  Then if it's been one day. And it hasn't been edited, which we expect that to happen, they'll get a reminder to please now do it in the next 24 to 72 hours.  Their goal is to get it done within three days max. So now if it's been two days after it's been submitted, it's technically day three.  This is an email to the clinical team. I now loop in care. So they know as well to follow up with the review team to see what's going on and like where things are at.  Yeah. then from there, it'll probably be manual, but those are just like the automatic, automated triggers for the review team following up.  And then this is again, where I'm not a hundred percent sure on the process, but I'm sure that there's an email that gets sent to the BCBAs when feedback is sent.  So like, if it is, please disregard, but I put it in there just in case because I didn't know.  And then, so sending it to them and then the same thing. So I added a status. On this board.  So this is the board I was talking about. It's off expiry on the client's board. And all of these triggers are coming from the progress report status.  So I added in here observation scheduled, observation completed. I also added resubmitted with edits slash review because I believe that there's times that our review team still has to give it approval before we submit.  Right, Taylor? Yeah. Okay. So yeah, so I was like, I think that needs to be a status. So we're all aware of like, what's actually happening here.  Right. Especially sometimes they have to go back and forth. Right, right. You know, right. So yeah, so there's times that it's going to go from feedback sent to BCBA, resubmitted, feedback, resubmitted, if there's a lot of edits.  So yeah, yeah, right. So I added that in just to make sure. And then, okay, so then it sounded like Reese was asking for more updates when things were needed.  So I did like a resubmitted with edits for them to review email. Again, this already might be done, but just have added it in.  And then the last thing is this is a new requested automation.
+
+37:10 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  It's similar to what we do for recruiting.
+
+37:12 - Kara David (Horizons ABA)
+  I would love if we could build this, which it's a daily status log. It can be sent to all of these people just so everyone is aware.  And it's going to tell everyone, the review team and our care team and our team, who's in sent for review, who's in feedback, who's resubmitted.  And with edits and they're waiting for review and whose approval has been requested. And then I also want to add in to this same chart for the initial authorizations, because this is for that review team.  So who is in TP in review? And I wasn't sure if there was any other statuses that he used outside of TP in review.  I think that that's it.
+
+37:51 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  Right, Taylor?
+
+37:52 - Kara David (Horizons ABA)
+  To my knowledge, that's it. So, but this, like, these are all statuses from the progress report.
+
+37:59 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  support.
+
+37:59 - Kara David (Horizons ABA)
+  think that's Right. Where TP and review comes from client status.
+
+38:08 - Taylor Lakey (Horizons ABA)
+  Yeah. Treatment plan completed, treatment plan reviewed.
+
+38:10 - Kara David (Horizons ABA)
+  Like, so I don't, this is where I need to follow up with Chris to see if there's anything else he uses to track the progress of the initial authorizations.
+
+38:20 - Taylor Lakey (Horizons ABA)
+  You know what I mean, Taylor? Yeah. Yeah. I would totally ask him. I think that that's pretty much what he uses, but I don't want to speak out of turn and say.  Okay. No problem.
+
+38:31 - Kara David (Horizons ABA)
+  So, okay. Just wanted, because you guys are going to get this email. I thought it would be beneficial to just kind of talk through it and why the changes are happening.  No, I mean, this is, first of all, this is great.
+
+38:45 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  I mean, you know, the whole doc you put through and this walkthrough is really helpful. And I'll, you know, like do a quick walkthrough of like, you know, just to make sure in a high level picture I understood it.  So in a nutshell, what we're trying to do is like the assessment completed automation. Jau. See. So, Maleoooooo. So had for the treatment plan, we want to have the same set of for the progress report with the 67 days, like, you know, when it starts and then so that we are also tracking when they're doing the assessment for the progress report, not just for the treatment plans.  And secondly, the, the whole progress report will, the flow goes as is it just the team is in the days at which the emails were being sent mostly.  And the other flow, which was like, you know, mainly the send for review, the communication between the BCBA and the review team, we already have emails that go like on each status, for example, if someone is clicking send for review, then, you know, the email goes to the review team, same if they, you know, add the comments and stuff.  So my question is, like, should we update then just the email templates there that you shared? Or is it okay that we continue with the, with the existing ones?  I don't know what those email templates look like.
+
+39:52 - Kara David (Horizons ABA)
+  I think that maybe update just because we give a timeline in there, because this is a new timeline that we're putting into effect.  So maybe we just Just update the timeline for that initial, so everyone's on the same page. Absolutely. But yeah, I think you covered it.  It's mainly just like we're adding in a few extra steps of follow-up, more days in advance. We're really just trying to be more compliant.  Right now, we're seeing, we asked for them, as Taylor read the email for three weeks in advance, we're not getting that.  And if the auth expires, we shouldn't be providing the therapy. It's just like, it's a big mess and we're not compliant.  And then there's a chance we're not getting paid by insurance. So we are trying our best to clean this up.  And we want to like, we've already notified the team that this is the goal, but like, we want to be like hard running this by June 1st is like the goal.
+
+40:45 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  I mean, that's, that's, that's totally doable. think the automation side, again, we can, I'll probably do another loom with just explaining how the things would work, you know, post automation setup.  And once that's aggregated on, then we'll, you know, jump onto building this. But I don't think, I, I, yeah, I really think a week is enough for us to just build out all the automation.  So yeah, it's, it's, I think the June 1st is more than enough. Um, and one last question I had, yeah, about the followups of, like, obviously we'll create separate automation where, you know, you, now you are also getting the report of, you on a daily basis of, you know, what, what the status is looks like.  And the Reese was already receiving emails on a daily basis of like, you know, what are the ones that are on his plate for review?  I think for some reason, the progress report automation was not working well. That's why he was only being notified about the treatment plans and not the progress report, but we already fixed that, believe, Jay.  So now he should be getting all those updates as well. Okay. Yeah.
+
+41:45 - Kara David (Horizons ABA)
+  The progress reports are more essential to be working where initial, we haven't even started where these are like, we're in active therapy, we're billing.  So it's like, we need them to be going through and then you're, I know you're on these email chains.  we're, So Madeline to the review team. So there's been some communication in regards to either splitting them by state or having Reese be the main and then saying, I can't do it.  Madeline does it. And if Madeline can't do it, then it goes to Jill. So we're still hashing it out, but I think it's still going to be using that clinical review thing.  I think in this notes, I might've put, we might be putting in Monday, which I think would be really beneficial for the team, a status that just says the reviewer.  So we know if it's Reese, Madeline or Jill. So then everyone's on the same page for that. So that once they do it, they, you know, if they're the one who starts to edit, I don't know if it's possible then for it to be like, oh, Reese is the reviewer and it could update a status in Monday.
+
+42:43 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  Oh, you mean who the reviewer is of the treatment plan doc? Yeah, we can definitely add it. It would need to like update the way the treatment plan template is and then how we are storing that information in Monday as well.  But yeah, we can definitely add that in there as well. Okay, cool. Anything else, Taylor? Sorry, Abhi, go ahead.  No, I saying, like, just for the next steps, probably me and Jay, like, go through the dog, just make sure that, you know, we understand it.  And by the end of day one day, we will, you know, record a little, just walking you through, like, you know, what the setup would look like once it's built.  And yeah, hopefully then we can just, you know, have back and forth and, and finalize the approach. Okay, I'm going to email this to you guys.
+
+43:28 - Kara David (Horizons ABA)
+  I'm going to add those few screenshots, just so you know, like, what I'm referencing and for the initial off.  And then, Taylor, do you feel like I missed anything? I don't think so. I mean, double check with Chris.
+
+43:40 - Taylor Lakey (Horizons ABA)
+  But I think that you, you covered it. Like, that's everything that we've talked about. So I feel like we're in a good spot.  Yeah, my only concern is like, not, it's not a concern.
+
+43:50 - Kara David (Horizons ABA)
+  It's just, I don't have the answers as for how Chris's current process overlaps with this. So we might have to address that a little bit.  But I'll send this over. Just for a quick second. The staff matching has been great. My only thing is for BCBAs, can we just list every single client?  And I could search them and click them. Where like right now, there was a client missing, I couldn't find them in to send a potential.  So if we could just make sure everyone's listed from auth requested all the way up through services paused. Got it.  Yeah, we'll add that. That's a simple fix.
+
+44:29 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  I'll get that in today only. Okay, cool.
+
+44:31 - Kara David (Horizons ABA)
+  I haven't been running, sending the emails from there just because I, but I've been doing the copying alone is just like, it looks great.  So it's been really good.
+
+44:41 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  Awesome. Yeah, that's good to hear. And again, like anytime you notice like there is an issue with, you know, this person should have been found, but it's not being, so just let us know.  It's now pretty easy for us to just make changes to algorithm and make sure that it, it covers those missing ones.  Yep. Yeah, I'll tell you this is like a huge one for you is because I
+
+45:00 - Kara David (Horizons ABA)
+  Haven't been using the old process for like the last week. So that's a big deal. Oh, that's a big deal.
+
+45:05 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  Yeah, I know we spent a lot of time fine tuning that approach, but it is finally great to know that it's working.  Yeah, I told Juliette, I'm like, I said, don't even look at the old process.
+
+45:16 - Kara David (Horizons ABA)
+  I said, trust it. It's working. The only thing we're seeing is like the drive times aren't a hundred percent, but it depends on what time of the day it's being mapped at compared to what you guys are running.  So I'm good with that drive time not being a hundred percent because it's never going to be a hundred percent.  Yeah, has been, it's been really good.
+
+45:31 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  Very happy with it. Awesome. That's, that's perfect. Actually, just thinking about that, we can give you an option to select at what time of the day you want to see the drive time.  Because right now I think we are doing it like 5 p.m. in the evening where, you know, we are calculating the drivers, maybe we will be able to do it like, you know, on different times.
+
+45:50 - Kara David (Horizons ABA)
+  Yeah, I think we were doing like that five or six because that's when a lot of the times people are driving and that's the heaviest traffic.  So I think that's why we planned for that. Yeah. There we go. It's a, it's a. I'd rather it be over than what it actually is, so then they know.  So no, that's good.
+
+46:05 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  Yeah, it's been really good.
+
+46:07 - Kara David (Horizons ABA)
+  Um, yeah, no, yeah, I don't have anything else to say. I think that's it.
+
+46:15 - Taylor Lakey (Horizons ABA)
+  I just thought of something. All of the automations that are associated with my email, um, we need to probably change it to be, should we do it from care or should we do it from Jess care?  Yeah.
+
+46:31 - Kara David (Horizons ABA)
+  So yeah, I, I asked you, I know you already made it the care, the Kara at Horizons ABA. So if you need help, Alex said to let him know the plan is to auto forward to Taylor and then we're not going to bombard Jess yet, but maybe in the next week or two, we'll add her to get auto forwarded as well.  Um, and we will want to update all of the emails that come from Taylor. She has a list that come from Taylor.
+
+46:55 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  So then we can just update it.
+
+46:56 - Kara David (Horizons ABA)
+  And then when she comes back, it's still going to be in her inbox. Thanks. But then, however care coordination is split once Taylor, I don't know if you know, Taylor's having a baby, and she's about to have this baby in like three weeks.  That's great.
+
+47:09 - Taylor Lakey (Horizons ABA)
+  Actually, my sister also had a baby a month back.
+
+47:11 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  So yeah, mean, it's a great moment. Yeah, congratulations. Yeah, thank you. I'm 36 weeks.
+
+47:20 - Taylor Lakey (Horizons ABA)
+  So whenever she, she could come anytime. But yeah, that's like the safe zone now, right?
+
+47:27 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  Like 36 weeks, man. Yeah, it's fun to come out. Yeah, it's just great. Yeah. It's my sister. I just watched the whole process closely.  kind of, but yeah, it's good to know. so awesome. Yeah. Yeah. Yeah.
+
+47:41 - Taylor Lakey (Horizons ABA)
+  So we'll need to update everything because I won't be here for a couple months.
+
+47:48 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  Yeah. And the plan is for Jessica to stay with us as well.
+
+47:52 - Kara David (Horizons ABA)
+  So, and she'll probably stay in care coordination or at some capacity, depending on what that looks, depending on how we grow in the next three months.  Taylor's out, so it'd be nice to just have Jess, but having that main email is, we can always move her wherever she needs to go to receive certain emails.  Yeah. Got it.
+
+48:11 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  Yeah. So, yeah, so two things on my end, we will, you know, make sure that, again, Taylor, once you send the list, we'll make sure that all the emails that are being sent from yours are now being sent from the new email that we created.  And at the same time, I will set up a configuration where all the responses that come to care, I'll forward it to your email.  yeah. Okay.
+
+48:31 - Taylor Lakey (Horizons ABA)
+  Beautiful. I'll send you that list today, Abhi.
+
+48:35 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  Perfect. Yeah. Okay. All right. I think that was super productive.
+
+48:41 - Kara David (Horizons ABA)
+  There wasn't as many questions, which is great. Ticket-wise, the ticket process, I know sometimes, like, I'll forward something or, like, I'll try to submit tickets.  Is every, that's all okay, how we're doing it currently as a team? absolutely.
+
+48:55 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  I know, like, you know, with the emails that you need to, like, you know, flag the issue with you, usually you need to follow.  So I the process is working good, and yeah, I love these calls. mean, I was kind of missing it for the past two weeks when Alex was not available.  I was like, Alex, where are you? We felt the same way, but I'm like, even you, Abhijeet, I don't think I've been on a call with you in like three months.
+
+49:21 - Kara David (Horizons ABA)
+  And I'm like, wait, we used to have calls all the time.
+
+49:24 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  Yeah. We kind of had that, like, you know, a sprint where we just went through interview onboarding and it was like three calls a week and that two, two hour calls.  So I was, I was kind of getting used to it. Just want to check in and you're like, sometimes I just want to say hi.  Yeah, exactly. I get it. Awesome. Cool. Well, thank you guys.
+
+49:50 - Kara David (Horizons ABA)
+  I'll send this over before the end of the day. I'm just going to add in those few screenshots and I'll add in Taylor's email that she forwarded.  And then just know that Chris might follow. up with some things that we might not really adjust or change, but, um, yeah, we should be good to go with that.  Cool.
+
+50:08 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  That's awesome. Thank you guys.
+
+50:11 - Jessica Allin
+  All right. Thank y'all.
+
+50:12 - Abhijeet Gandhi (abhijeetgandhi02@gmail.com)
+  Thank you guys. And have a good day. You too.
+
+50:16 - Jay Pokharna
+  Bye, Abhi. Bye. Bye-bye.

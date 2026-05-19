@@ -1,0 +1,15 @@
+# Tokens / secrets
+.env
+.env.*
+*.env
+secrets.json
+credentials.json
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
